@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #017e40;
+}
+
+header {
+  background: #017e40;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+nav {
+  background: #06005c;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  background: #ffffff;
+  color: #000000;
+  padding: 20px;
+}
+
+footer {
+  background: #02381d;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+}
+
+.galery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  justify-items: center;
+}
+
+.galery img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  transition: transform 0.6s;
+  cursor: pointer;
+}
+.galery2 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  justify-items: center;
+}
+
+.galery2 img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  transition: transform 0.6s;
+  cursor: pointer;
+}
+
+.rotar {
+  transform: rotateY(180deg);
+}
+
+.videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+iframe, video {
+  width: 100%;
+  border-radius: 10px;
+}

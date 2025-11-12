@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Galeria </title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Galeria de imagenes</h1>
+        </header>
+        <section class="galery">
+            <img src="css/media/chip.jpg" alt="imagen 1">
+            <img src="css/media/tails.jpg" alt="imagen 2">
+            <img src="css/media/peru.jpg" alt="imagen 3">
+            <img src="css/media/ig.jpg" alt="imagen 4">
+        </section>
+                <section class="galery2">
+            <img src="css/media/fat.jpg" alt="imagen 5">
+            <img src="css/media/homer.jpg" alt="imagen 6">
+            <img src="css/media/bb.jpg" alt="imagen 7">
+            <img src="css/media/pm.jpg" alt="imagen 8">
+        </section>
+        <script> document.querySelectorAll('.galery img').forEach(img => {img.addEventListener('click', () => img.classList.toggle('rotar'));}); </script>
+        <script> document.querySelectorAll('.galery2 img').forEach(img => {img.addEventListener('click', () => img.classList.toggle('rotar'));}); </script>
+    </body>
+</html>
